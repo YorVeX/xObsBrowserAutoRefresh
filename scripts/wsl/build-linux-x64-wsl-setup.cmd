@@ -36,9 +36,9 @@ pause >nul
 
 cls
 
-echo Preparing build folder, installing .NET 10 SDK and necessary build depedencies...
+echo Preparing build folder, installing .NET 11 SDK and necessary build dependencies...
 REM All done in one line to prevent multiple sudo password prompts:
-wsl -d %WSL_DISTRO% sudo add-apt-repository -y ppa:dotnet/backports ^&^& sudo apt-get install -y dotnet-sdk-10.0 clang zlib1g-dev ^&^& sudo mkdir -p /build-net ^&^& sudo chown -R $USER:$USER /build-net
+wsl -d %WSL_DISTRO% sudo add-apt-repository -y ppa:dotnet/backports ^&^& sudo apt-get install -y dotnet-sdk-11.0 clang zlib1g-dev ^&^& sudo mkdir -p /build-net ^&^& sudo chown -R $USER:$USER /build-net
 
 if %ERRORLEVEL% == 0 (
   echo.
